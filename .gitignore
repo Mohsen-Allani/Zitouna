@@ -1,0 +1,8 @@
+# The photos and the trained weights are not included
+data/
+weights/
+
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
